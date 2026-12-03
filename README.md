@@ -1,0 +1,45 @@
+# WTOffline MOD Workshop
+
+**Windows x64 · v0.3.1 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
+
+**[Download for Windows / 下载 Windows 成品](WTOffline-MOD-Manager-0.3.1-win-x64.zip)**
+
+<a id="english"></a>
+## English
+
+A free, standalone mod manager for WTOffline. Install a ZIP, choose which mods a game copy will load, arrange their order and tune supported parameters without editing TypeScript.
+
+1. Download the ZIP above, extract it, then run **WTOffline-MOD-Manager.exe**. No installer, account or Python is required. Requires Windows 10/11 x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+2. Select your WTOffline launcher and the game copy **registered in that launcher**. Confirm that the Mods repository is the one the launcher uses.
+3. Install a trusted mod ZIP. Select the mod and use the pill switch in its details: **on** includes it in this copy's next launch; **off** excludes it. Turning a mod off does not uninstall it, and does not change any other copy. A fresh install is off by default.
+4. Stop the current game and its local server, then start the same copy through WTOffline for the change to take effect; this is not hot reload. The launcher can reject an invalid mod set, e.g. if a required dependency is missing. Do not edit the same configuration in two apps at once.
+
+**Using the mod library:** The **Load state** column shows **Enabled**, **Disabled**, or **Unknown** for this game copy, independently of version compatibility. An unbound copy is **Unknown**, not Disabled. Scroll inside the list to browse a collection of 100 mods, or search by name, ID or type. To reorder, clear the search, hold the **left mouse button** on the six-dot grip beside the row number and release at the insertion line. Move up / down is also available when the search is empty and the copy is writable. Reordering does not change activation. To remove a mod, select it, then use **Remove** in its details and confirm.
+
+**Free download; no activation fees.** The upstream WTOffline project is free and open source. This independent Workshop release is distributed as a free binary under its own terms; its source is not published here. If someone sold you this project as a paid download or activation, request a refund. This is not an official Gaijin product.
+
+<a id="chinese"></a>
+## 简体中文
+
+WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副本下次要加载哪些 MOD，调整顺序，也能直接修改已适配的参数，无需手改 TS。
+
+1. 下载页面上方的 Windows 成品 ZIP，解压后运行 **WTOffline-MOD-Manager.exe**。无需安装 Python、注册或激活；需要 Windows 10/11 x64 和 [微软 WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。
+2. 首次选择 WTOffline 启动器和**已在启动器登记的客户端副本**，核对底部 Mods 仓库是否与启动器一致。
+3. 安装可信来源的 MOD，选中它，在详情里点击胶囊开关。**启用**：该副本下次启动时纳入加载；**禁用**：下次跳过，但保留 MOD 文件和参数。新装默认禁用，不影响其他副本。
+4. 正在运行的游戏不会热切换。结束当前游戏及本地服务端，从 WTOffline 重新启动同一个副本；若有缺失依赖等问题，启动器仍可能拒绝这套组合。不要同时在两个程序中编辑同一配置。
+
+**使用模组库：** 每行的**加载状态**（已启用／已禁用／未知）与版本兼容性分开显示。未绑定时是**未知**，不是已禁用。安装了 100 个 MOD 也能在列表内滚动，或用名称、ID、类型搜索。排序时先清空搜索，按住行号左侧的六点拖柄，用**鼠标左键**拖至插入线处松开。已绑定可写副本且未筛选时，也可以使用「上移 / 下移」。排序不影响是否启用。需要移除时，选中模组，再用详情中的「移除 MOD」并确认。
+
+**免费下载，没有激活费。** WTOffline 离线项目开源、免费；这款独立管理工具也免费，本版采用单独的成品授权，本仓库不发布其源码。如果有人向你收取本项目的下载费或激活费，请向卖家申请退款。本工具非 Gaijin 官方产品。
+
+### Verify your download / 核对下载
+
+SHA-256 · `WTOffline-MOD-Manager-0.3.1-win-x64.zip`
+
+```text
+42107cb605153ed21b451b6de0d9b58753b159fa7ba50918f48fc2b0641b6bf5
+```
+
+[MOD development manual / 开发手册](https://wto-project.net/mod-docs) · [Community Discord / 社区频道](https://discord.gg/P566xWNpEs)
+
+Binary license and third-party notices are in the ZIP under **Licenses/**. 成品使用许可和第三方声明随包提供，见 **Licenses/**。
