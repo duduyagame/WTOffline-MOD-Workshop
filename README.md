@@ -1,8 +1,8 @@
 # WTOffline MOD Workshop
 
-**Windows x64 · v0.4.2 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
+**Windows x64 · v0.5.0 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
 
-**[Download for Windows / 下载 Windows 成品](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.4.2/WTOffline-MOD-Manager-0.4.2-win-x64.zip)**
+**[Download for Windows / 下载 Windows 成品](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.5.0/WTOffline-MOD-Manager-0.5.0-win-x64.zip)**
 
 
 
@@ -10,6 +10,10 @@
 ## English
 
 A free, standalone mod manager for WTOffline. Install a ZIP, choose which mods a game copy will load, arrange their order and tune supported parameters without editing TypeScript.
+
+Open **Creative Workshop** in the title bar to browse the public community catalog. Open a card for its instructions, author repository and version. Install or update a trusted mod into the bound Mods folder; the downloaded ZIP is not kept. A new mod is not automatically enabled. For your own local ZIP, use **Home → Install MOD**; your original archive is never deleted. Authors can use **Share MOD** to submit a listing for review. The catalog is separate from the tool release repository.
+
+**Updates on Home:** When the catalog verifies a newer release for the same MOD ID, Home shows the installed and available versions and an Update button. Confirm the change before anything downloads. The button disappears after updating. Only copies installed or updated by Creative Workshop have an Open in Workshop button; it jumps to that specific listing and opens its details. Side-loaded copies can still show available updates without being labeled as Workshop installs. An offline snapshot cannot authorize an update.
 
 **Updates:** Workshop 0.4.0 and newer automatically check the project's public Releases at startup and offer a manual **Check for updates** button. Confirm **Update & restart** to install an available version, or skip just that version. Switch from 0.3.1 or older by replacing the EXE manually once.
 
@@ -29,6 +33,10 @@ Click **Sort by dependencies**, left of **Install MOD**, to order the entire lib
 
 WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副本下次要加载哪些 MOD，调整顺序，也能直接修改已适配的参数，无需手改 TS。
 
+从顶栏进入**创意工坊**。点卡片查看用法、作者仓库和版本；确认来源可信后，可直接安装或更新到已绑定的 Mods 目录，不保留下载的 ZIP。新装不等于启用，需要时请回首页打开该 MOD 的开关。自己保存的 ZIP 仍从「首页 → 安装 MOD」导入，工具不会删除原件。作者可用「分享 MOD」提交条目供审核；工坊目录与工具本体的发行仓库相互独立。
+
+**首页更新提醒：** 当前目录核实同一 MOD ID 有新版时，首页会显示版本变化和「更新」；点击确认后才下载，更新成功按钮自动消失。只有实际通过创意工坊安装或更新过的 MOD 才显示「前往创意工坊」：点击会定位到对应卡片并自动打开详情。手动装的 MOD 也能提示新版，但不会仅因同名或同 ID 被标为来自工坊。离线缓存不用于确认更新。
+
 **工具更新：**从 0.4.0 起，启动时会自动检测；也可按顶栏的 **检测更新**。发现新版可选择「更新并重启」「稍后」「不再提示此版本」。0.3.1 或更旧版本须先手动替换一次 EXE。
 
 1. 从 GitHub Releases 下载 Windows 成品 ZIP，解压后运行 **WTOffline-MOD-Manager.exe**。无需安装 Python、注册或激活；需要 Windows 10/11 x64 和 [微软 WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。
@@ -44,12 +52,12 @@ WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副�
 
 ### Verify your download / 核对下载
 
-SHA-256 · `WTOffline-MOD-Manager-0.4.2-win-x64.zip`
+SHA-256 · `WTOffline-MOD-Manager-0.5.0-win-x64.zip`
 
 ```text
-3fdac76db4349964d6f1bb761a503c255828ba9137e61d4d3d719f2c7306278c
+41f1346816ab80866fc27d11a66d852588f27971e2ab70a3cefb156f2ac8e20b
 ```
 
-[MOD development manual / 开发手册](https://wto-project.net/mod-docs) · [Community Discord / 社区频道](https://discord.gg/P566xWNpEs)
+[MOD development manual / 开发手册](https://wto-project.net/mod-docs) · [Workshop catalog / 工坊目录](https://github.com/duduyagame/WTOffline-Workshop-Catalog) · [Community Discord / 社区频道](https://discord.gg/P566xWNpEs)
 
 Binary license and third-party notices are in the ZIP under **Licenses/**. 成品使用许可和第三方声明随包提供，见 **Licenses/**。
