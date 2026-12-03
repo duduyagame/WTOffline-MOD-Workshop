@@ -1,13 +1,15 @@
 # WTOffline MOD Workshop
 
-**Windows x64 · v0.3.1 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
+**Windows x64 · v0.4.0 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
 
-**[Download for Windows / 下载 Windows 成品](WTOffline-MOD-Manager-0.3.1-win-x64.zip)**
+**[Download for Windows / 下载 Windows 成品](WTOffline-MOD-Manager-0.4.0-win-x64.zip)**
 
 <a id="english"></a>
 ## English
 
 A free, standalone mod manager for WTOffline. Install a ZIP, choose which mods a game copy will load, arrange their order and tune supported parameters without editing TypeScript.
+
+**Updates:** Workshop 0.4.0 and newer automatically check the project's public Releases at startup and offer a manual **Check for updates** button. Confirm **Update & restart** to install an available version, or skip just that version. Switch from 0.3.1 or older by replacing the EXE manually once.
 
 1. Download the ZIP above, extract it, then run **WTOffline-MOD-Manager.exe**. No installer, account or Python is required. Requires Windows 10/11 x64 and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 2. Select your WTOffline launcher and the game copy **registered in that launcher**. Confirm that the Mods repository is the one the launcher uses.
@@ -23,6 +25,8 @@ A free, standalone mod manager for WTOffline. Install a ZIP, choose which mods a
 
 WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副本下次要加载哪些 MOD，调整顺序，也能直接修改已适配的参数，无需手改 TS。
 
+**工具更新：**从 0.4.0 起，启动时会自动检测；也可按顶栏的 **检测更新**。发现新版可选择「更新并重启」「稍后」「不再提示此版本」。0.3.1 或更旧版本须先手动替换一次 EXE。
+
 1. 下载页面上方的 Windows 成品 ZIP，解压后运行 **WTOffline-MOD-Manager.exe**。无需安装 Python、注册或激活；需要 Windows 10/11 x64 和 [微软 WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。
 2. 首次选择 WTOffline 启动器和**已在启动器登记的客户端副本**，核对底部 Mods 仓库是否与启动器一致。
 3. 安装可信来源的 MOD，选中它，在详情里点击胶囊开关。**启用**：该副本下次启动时纳入加载；**禁用**：下次跳过，但保留 MOD 文件和参数。新装默认禁用，不影响其他副本。
@@ -34,10 +38,10 @@ WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副�
 
 ### Verify your download / 核对下载
 
-SHA-256 · `WTOffline-MOD-Manager-0.3.1-win-x64.zip`
+SHA-256 · `WTOffline-MOD-Manager-0.4.0-win-x64.zip`
 
 ```text
-42107cb605153ed21b451b6de0d9b58753b159fa7ba50918f48fc2b0641b6bf5
+e51fe2cf0f820d14aa2d4c008a7b4074590ec6120d5f29a66509dc8e1a76687a
 ```
 
 [MOD development manual / 开发手册](https://wto-project.net/mod-docs) · [Community Discord / 社区频道](https://discord.gg/P566xWNpEs)
