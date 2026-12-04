@@ -1,8 +1,8 @@
 # WTOffline MOD Workshop
 
-**Windows x64 · v0.5.6 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
+**Windows x64 · v0.5.7 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
 
-**[Download for Windows / 下载 Windows 成品](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.5.6/WTOffline-MOD-Manager-0.5.6-win-x64.zip)**
+**[Download for Windows / 下载 Windows 成品](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.5.7/WTOffline-MOD-Manager-0.5.7-win-x64.zip)**
 
 
 
@@ -56,10 +56,10 @@ WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副�
 
 ### Verify your download / 核对下载
 
-SHA-256 · `WTOffline-MOD-Manager-0.5.6-win-x64.zip`
+SHA-256 · `WTOffline-MOD-Manager-0.5.7-win-x64.zip`
 
 ```text
-6b1a60d662752b69d5f9d9d20817ca06d6f8f732b85da0c90dbc220ac85d9b11
+763c0048c8cbb9dcd289dc4b29aa252f4e464882e239a36c626c191337b351ae
 ```
 
 [MOD development manual / 开发手册](https://wto-project.net/mod-docs) · [Workshop catalog / 工坊目录](https://github.com/duduyagame/WTOffline-Workshop-Catalog) · [Community Discord / 社区频道](https://discord.gg/P566xWNpEs)
