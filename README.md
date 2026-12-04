@@ -1,8 +1,8 @@
 # WTOffline MOD Workshop
 
-**Windows x64 · v0.5.5 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
+**Windows x64 · v0.5.6 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
 
-**[Download for Windows / 下载 Windows 成品](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.5.5/WTOffline-MOD-Manager-0.5.5-win-x64.zip)**
+**[Download for Windows / 下载 Windows 成品](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.5.6/WTOffline-MOD-Manager-0.5.6-win-x64.zip)**
 
 
 
@@ -21,6 +21,8 @@ Open **Creative Workshop** in the title bar to browse the public community catal
 2. Select your WTOffline launcher and the game copy **registered in that launcher**. Confirm that the Mods repository is the one the launcher uses.
 3. Open **Install MOD**, drop a trusted ZIP into the dashed box or choose it manually, and confirm the preview. Select the mod and use the pill switch in its details: **on** includes it in this copy's next launch; **off** excludes it. Turning a mod off does not uninstall it, and does not change any other copy. A fresh install is off by default.
 4. Stop the current game and its local server, then start the same copy through WTOffline for the change to take effect; this is not hot reload. The launcher can reject an invalid mod set, e.g. if a required dependency is missing. Do not edit the same configuration in two apps at once.
+
+**Configure and bind:** Launcher compatibility warnings do not prevent saving validated mod parameters. Missing saved launcher or game client paths open Paths on startup.
 
 **Using the mod library:** The **Load state** column shows **Enabled**, **Disabled**, or **Unknown** for this game copy, independently of version compatibility. An unbound copy is **Unknown**, not Disabled. Scroll inside the list to browse a collection of 100 mods, or search by name, ID or type. To reorder, clear the search, hold the **left mouse button** on the six-dot grip beside the row number and release at the insertion line. Move up / down is also available when the search is empty and the copy is writable. Reordering does not change activation. To remove a mod, select it, then use **Remove** in its details and confirm.
 
@@ -44,6 +46,8 @@ WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副�
 3. 点 **安装 MOD**，将可信的 ZIP 拖入虚线框或手动选择，核对后确认。选中模组，在详情里点击胶囊开关。**启用**：该副本下次启动时纳入加载；**禁用**：下次跳过，但保留 MOD 文件和参数。新装默认禁用，不影响其他副本。
 4. 正在运行的游戏不会热切换。结束当前游戏及本地服务端，从 WTOffline 重新启动同一个副本；若有缺失依赖等问题，启动器仍可能拒绝这套组合。不要同时在两个程序中编辑同一配置。
 
+**配置与绑定：** 启动器兼容提示不限制编辑和保存通过校验的模组参数。已绑定的启动器或客户端路径失效时，工具启动会弹出路径设置。
+
 **使用模组库：** 每行的**加载状态**（已启用／已禁用／未知）与版本兼容性分开显示。未绑定时是**未知**，不是已禁用。安装了 100 个 MOD 也能在列表内滚动，或用名称、ID、类型搜索。排序时先清空搜索，按住行号左侧的六点拖柄，用**鼠标左键**拖至插入线处松开。已绑定可写副本且未筛选时，也可以使用「上移 / 下移」。排序不影响是否启用。需要移除时，选中模组，再用详情中的「移除 MOD」并确认。
 
 点击「安装 MOD」左侧的「按依赖排序」，即使正在搜索也会排序整个模组库。根据 `requires`、`load_after`、`load_before` 调整顺序；当多个 MOD 都可排到下一位时，优先保留原先在前的。结果写入当前副本，启动器刷新或重新打开模组页后读取。缺少依赖或依赖未启用时只提示；循环依赖不会改动原顺序。
@@ -52,10 +56,10 @@ WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副�
 
 ### Verify your download / 核对下载
 
-SHA-256 · `WTOffline-MOD-Manager-0.5.5-win-x64.zip`
+SHA-256 · `WTOffline-MOD-Manager-0.5.6-win-x64.zip`
 
 ```text
-c421035988efea07dcdb062ef5ced626dabc64a8cbc1c9944665d220497fcb60
+6b1a60d662752b69d5f9d9d20817ca06d6f8f732b85da0c90dbc220ac85d9b11
 ```
 
 [MOD development manual / 开发手册](https://wto-project.net/mod-docs) · [Workshop catalog / 工坊目录](https://github.com/duduyagame/WTOffline-Workshop-Catalog) · [Community Discord / 社区频道](https://discord.gg/P566xWNpEs)
