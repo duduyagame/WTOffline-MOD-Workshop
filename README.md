@@ -2,7 +2,7 @@
 
 **Windows x64 · v0.5.7 · SKY Tuan**　|　[English](#english) · [简体中文](#chinese)
 
-**[Download for Windows / 下载 Windows 成品](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.5.7/WTOffline-MOD-Manager-0.5.7-win-x64.zip)**
+**[Download for Windows / 下载 Windows 成品](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.5.7/WTOffline-MOD-Manager-0.5.7-win-x64.zip)** · **[Download tool source / 下载工具源码](https://github.com/duduyagame/WTOffline-MOD-Workshop/releases/download/v0.5.7/WTOffline-MOD-Manager-0.5.7-source.zip)**
 
 
 
@@ -28,7 +28,7 @@ Open **Creative Workshop** in the title bar to browse the public community catal
 
 Click **Sort by dependencies**, left of **Install MOD**, to order the entire library using `requires`, `load_after` and `load_before`. When several mods are eligible, their current positions break ties. The selected copy’s load order is saved for the launcher; refresh or reopen its Mods view if already open. Missing or disabled requirements are reported, not installed or enabled. A dependency cycle leaves the order untouched.
 
-**Free download; no activation fees.** The upstream WTOffline project is free and open source. This independent Workshop release is distributed as a free binary under its own terms; its source is not published here. If someone sold you this project as a paid download or activation, request a refund. This is not an official Gaijin product.
+**Free download; no activation fees.** The upstream WTOffline project is free and open source. This independent Workshop release is distributed as a free binary under its own terms; the matching tool source is available as a separate Releases asset, with bilingual build instructions and third-party notices. This does not grant a new open-source license. If someone sold you this project as a paid download or activation, request a refund. This is not an official Gaijin product.
 
 <a id="chinese"></a>
 ## 简体中文
@@ -52,7 +52,7 @@ WTOffline 的免费独立 MOD 管理工具：安装 ZIP，选择某个游戏副�
 
 点击「安装 MOD」左侧的「按依赖排序」，即使正在搜索也会排序整个模组库。根据 `requires`、`load_after`、`load_before` 调整顺序；当多个 MOD 都可排到下一位时，优先保留原先在前的。结果写入当前副本，启动器刷新或重新打开模组页后读取。缺少依赖或依赖未启用时只提示；循环依赖不会改动原顺序。
 
-**免费下载，没有激活费。** WTOffline 离线项目开源、免费；这款独立管理工具也免费，本版采用单独的成品授权，本仓库不发布其源码。如果有人向你收取本项目的下载费或激活费，请向卖家申请退款。本工具非 Gaijin 官方产品。
+**免费下载，没有激活费。** WTOffline 离线项目开源、免费；这款独立管理工具也免费，本版成品许可不变；工具源码以独立附件公开，含中英文构建说明及第三方声明。本次公开不另行授予开源许可。如果有人向你收取本项目的下载费或激活费，请向卖家申请退款。本工具非 Gaijin 官方产品。
 
 ### Verify your download / 核对下载
 
@@ -64,4 +64,12 @@ SHA-256 · `WTOffline-MOD-Manager-0.5.7-win-x64.zip`
 
 [MOD development manual / 开发手册](https://wto-project.net/mod-docs) · [Workshop catalog / 工坊目录](https://github.com/duduyagame/WTOffline-Workshop-Catalog) · [Community Discord / 社区频道](https://discord.gg/P566xWNpEs)
 
-Binary license and third-party notices are in the ZIP under **Licenses/**. 成品使用许可和第三方声明随包提供，见 **Licenses/**。
+Binary license and third-party notices are in the Windows ZIP under **Licenses/**. 成品许可和第三方声明见 Windows ZIP 内的 **Licenses/**。
+
+SHA-256 · `WTOffline-MOD-Manager-0.5.7-source.zip`
+
+```text
+6a671ba96654109a094024c9537c32116601da687981068cdef837c180b545c1
+```
+
+The repository tag auto-generated archive is not the tool source package. GitHub 标签自动生成的 `Source code (zip)` 不是工具源码；请下载上面列出的附件。
